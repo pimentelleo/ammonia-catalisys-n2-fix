@@ -1,0 +1,10 @@
+&PROJWFC
+  prefix = 'gs_ba2_clean'
+  outdir = './tmp'
+  ngauss = 0
+  degauss = 0.015
+  Emin = -15.0
+  Emax = 15.0
+  DeltaE = 0.05
+  filpdos = 'gs_ba2_clean.pdos'
+/

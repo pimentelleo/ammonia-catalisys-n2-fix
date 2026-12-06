@@ -1,0 +1,18 @@
+&INPUTPP
+  prefix   = 'fe2co1_lan_vn_n2'
+  outdir   = './tmp'
+  filplot  = 'rho_total.dat'
+  plot_num = 0
+/
+&PLOT
+  nfile         = 3
+  filepp(1)     = 'rho_total.dat'
+  weight(1)     = 1.0
+  filepp(2)     = 'rho_slab.dat'
+  weight(2)     = -1.0
+  filepp(3)     = 'rho_n2.dat'
+  weight(3)     = -1.0
+  iflag         = 3
+  output_format = 6
+  fileout       = 'delta_rho_n2_activation.cube'
+/

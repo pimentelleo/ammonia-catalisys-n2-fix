@@ -1,0 +1,10 @@
+! LOBSTER input for ICOHP/COOP bonding analysis of Fe2Co1@LaN(100)-VN + *N2
+COHPstartEnergy  -15.0
+COHPendEnergy      6.0
+basisSet          pbeVaspFit2015
+includeOrbitals   s p d
+cohpGenerator     from 1.0 to 2.6 type N type N
+cohpGenerator     from 1.5 to 2.6 type Fe type N
+cohpGenerator     from 1.5 to 2.6 type Co type N
+cohpGenerator     from 2.0 to 3.0 type La type N
+cohpGenerator     from 2.0 to 3.1 type Fe type Co

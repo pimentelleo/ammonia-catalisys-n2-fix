@@ -1,0 +1,10 @@
+&PROJWFC
+  prefix  = 'fe2co1_lan_vn_n2'
+  outdir  = './tmp'
+  ngauss  = 0
+  degauss = 0.015
+  Emin    = -12.0
+  Emax    = 8.0
+  DeltaE  = 0.02
+  filpdos = 'fe2co1_lan_vn_n2.pdos'
+/

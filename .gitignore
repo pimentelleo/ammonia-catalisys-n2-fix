@@ -1,0 +1,17 @@
+# Python & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv*/
+*.tmp
+*.log
+tmp/
+*.wfc*
+*.save/
+*.mix*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

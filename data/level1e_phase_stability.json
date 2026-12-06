@@ -1,0 +1,708 @@
+{
+  "models": {
+    "medium-omat-0": {
+      "n2_shift_eV": -0.3607,
+      "bulk_formation_enthalpies_eV": {
+        "LaN": -2.741,
+        "LaH2": -2.389,
+        "LaH3": -3.131,
+        "BaH2": -1.976,
+        "Ba2N": -1.314,
+        "Ba3N2": -1.393,
+        "BaNH": -1.953,
+        "SrH2": -2.117,
+        "Sr2N": -1.725,
+        "Sr3N2": -2.041,
+        "SrNH": -2.209,
+        "CaH2": -2.231,
+        "Ca2N": -2.385,
+        "Ca3N2": -3.182,
+        "CaNH": -2.421
+      },
+      "bulk_meta": {
+        "La": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -5.3052,
+          "vol_per_fu": 33.84
+        },
+        "Ba": {
+          "n_atoms": 2,
+          "n_fu": 2,
+          "E_per_fu": -2.0711,
+          "vol_per_fu": 61.7
+        },
+        "Sr": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -1.8313,
+          "vol_per_fu": 53.34
+        },
+        "Ca": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -2.1618,
+          "vol_per_fu": 40.25
+        },
+        "LaN": {
+          "n_atoms": 8,
+          "n_fu": 4,
+          "E_per_fu": -16.5361,
+          "vol_per_fu": 36.16
+        },
+        "LaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -14.112,
+          "vol_per_fu": 42.56
+        },
+        "LaH3": {
+          "n_atoms": 16,
+          "n_fu": 4,
+          "E_per_fu": -18.063,
+          "vol_per_fu": 42.06
+        },
+        "BaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.4645,
+          "vol_per_fu": 54.85
+        },
+        "SrH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.3662,
+          "vol_per_fu": 43.23
+        },
+        "CaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.8104,
+          "vol_per_fu": 33.88
+        },
+        "Ba2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -13.9467,
+          "vol_per_fu": 104.27
+        },
+        "Sr2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -13.8779,
+          "vol_per_fu": 85.0
+        },
+        "Ca2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -15.1988,
+          "vol_per_fu": 66.79
+        },
+        "Ba3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -24.5277,
+          "vol_per_fu": 145.36
+        },
+        "Sr3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -24.5154,
+          "vol_per_fu": 124.16
+        },
+        "Ca3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -26.648,
+          "vol_per_fu": 100.91
+        },
+        "Ca3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -26.1644,
+          "vol_per_fu": 104.76
+        },
+        "Sr3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -24.2383,
+          "vol_per_fu": 125.68
+        },
+        "Ba3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -24.5868,
+          "vol_per_fu": 153.48
+        },
+        "BaNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -15.7231,
+          "vol_per_fu": 53.23
+        },
+        "SrNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -15.7397,
+          "vol_per_fu": 42.94
+        },
+        "CaNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -16.2822,
+          "vol_per_fu": 34.88
+        },
+        "Ba3N2": {
+          "best_polymorph": "bix",
+          "E_per_fu": -24.5868,
+          "dE_hex_minus_bix": 0.059
+        },
+        "Sr3N2": {
+          "best_polymorph": "hex",
+          "E_per_fu": -24.5154,
+          "dE_hex_minus_bix": -0.2771
+        },
+        "Ca3N2": {
+          "best_polymorph": "hex",
+          "E_per_fu": -26.648,
+          "dE_hex_minus_bix": -0.4837
+        }
+      },
+      "host_LaN_stability": {
+        "250C_10bar": {
+          "dG_LaN_to_LaH2_eV": 0.306,
+          "dG_LaN_to_LaH3_eV": -0.195
+        },
+        "300C_10bar": {
+          "dG_LaN_to_LaH2_eV": 0.355,
+          "dG_LaN_to_LaH3_eV": -0.113
+        }
+      },
+      "dopants": {
+        "Ba": {
+          "ionic_radius_A": 1.35,
+          "E_surface_segregation_eV": -1.209,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 0.972,
+            "to_M3N2": 1.488,
+            "to_MH2_NH3": -1.279,
+            "to_MH2_N2": -1.094,
+            "to_MNH": -0.446,
+            "min_dG_per_complex_eV": -1.279,
+            "min_dG_per_M_eV": -0.64,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 0.972,
+            "to_M3N2": 1.506,
+            "to_MH2_NH3": -1.162,
+            "to_MH2_N2": -1.01,
+            "to_MNH": -0.326,
+            "min_dG_per_complex_eV": -1.162,
+            "min_dG_per_M_eV": -0.581,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": 1.144,
+            "to_M3N2": 1.803,
+            "to_MH2_NH3": 0.486,
+            "to_MH2_N2": -0.073,
+            "to_MNH": 0.794,
+            "min_dG_per_complex_eV": -0.073,
+            "min_dG_per_M_eV": -0.037,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        },
+        "Sr": {
+          "ionic_radius_A": 1.18,
+          "E_surface_segregation_eV": 0.213,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 0.632,
+            "to_M3N2": 1.127,
+            "to_MH2_NH3": -1.491,
+            "to_MH2_N2": -1.306,
+            "to_MNH": -0.888,
+            "min_dG_per_complex_eV": -1.491,
+            "min_dG_per_M_eV": -0.746,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 0.632,
+            "to_M3N2": 1.145,
+            "to_MH2_NH3": -1.374,
+            "to_MH2_N2": -1.222,
+            "to_MNH": -0.767,
+            "min_dG_per_complex_eV": -1.374,
+            "min_dG_per_M_eV": -0.687,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": 0.765,
+            "to_M3N2": 1.403,
+            "to_MH2_NH3": 0.235,
+            "to_MH2_N2": -0.324,
+            "to_MNH": 0.313,
+            "min_dG_per_complex_eV": -0.324,
+            "min_dG_per_M_eV": -0.162,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        },
+        "Ca": {
+          "ionic_radius_A": 1.0,
+          "E_surface_segregation_eV": 0.122,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 0.767,
+            "to_M3N2": 1.161,
+            "to_MH2_NH3": -0.924,
+            "to_MH2_N2": -0.739,
+            "to_MNH": -0.518,
+            "min_dG_per_complex_eV": -0.924,
+            "min_dG_per_M_eV": -0.462,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 0.767,
+            "to_M3N2": 1.178,
+            "to_MH2_NH3": -0.807,
+            "to_MH2_N2": -0.655,
+            "to_MNH": -0.397,
+            "min_dG_per_complex_eV": -0.807,
+            "min_dG_per_M_eV": -0.404,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": 0.04,
+            "to_M3N2": 0.577,
+            "to_MH2_NH3": -0.058,
+            "to_MH2_N2": -0.617,
+            "to_MNH": -0.176,
+            "min_dG_per_complex_eV": -0.617,
+            "min_dG_per_M_eV": -0.308,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        }
+      },
+      "elapsed_s": 171.8
+    },
+    "medium-mpa-0": {
+      "n2_shift_eV": -0.3477,
+      "bulk_formation_enthalpies_eV": {
+        "LaN": -2.822,
+        "LaH2": -2.282,
+        "LaH3": -2.96,
+        "BaH2": -1.885,
+        "Ba2N": -1.347,
+        "Ba3N2": -1.554,
+        "BaNH": -1.913,
+        "SrH2": -2.064,
+        "Sr2N": -1.849,
+        "Sr3N2": -2.382,
+        "SrNH": -2.296,
+        "CaH2": -2.174,
+        "Ca2N": -2.487,
+        "Ca3N2": -3.663,
+        "CaNH": -2.576
+      },
+      "bulk_meta": {
+        "La": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -5.337,
+          "vol_per_fu": 34.27
+        },
+        "Ba": {
+          "n_atoms": 2,
+          "n_fu": 2,
+          "E_per_fu": -2.1275,
+          "vol_per_fu": 59.66
+        },
+        "Sr": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -1.8843,
+          "vol_per_fu": 52.62
+        },
+        "Ca": {
+          "n_atoms": 4,
+          "n_fu": 4,
+          "E_per_fu": -2.2315,
+          "vol_per_fu": 40.41
+        },
+        "LaN": {
+          "n_atoms": 8,
+          "n_fu": 4,
+          "E_per_fu": -16.5543,
+          "vol_per_fu": 36.35
+        },
+        "LaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -14.1402,
+          "vol_per_fu": 43.1
+        },
+        "LaH3": {
+          "n_atoms": 16,
+          "n_fu": 4,
+          "E_per_fu": -18.079,
+          "vol_per_fu": 41.82
+        },
+        "BaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.5331,
+          "vol_per_fu": 53.07
+        },
+        "SrH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.4694,
+          "vol_per_fu": 43.62
+        },
+        "CaH2": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -10.9265,
+          "vol_per_fu": 34.52
+        },
+        "Ba2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -13.9977,
+          "vol_per_fu": 102.95
+        },
+        "Sr2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -14.0133,
+          "vol_per_fu": 85.66
+        },
+        "Ca2N": {
+          "n_atoms": 9,
+          "n_fu": 3,
+          "E_per_fu": -15.3459,
+          "vol_per_fu": 66.42
+        },
+        "Ba3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -24.7272,
+          "vol_per_fu": 141.89
+        },
+        "Sr3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -24.8263,
+          "vol_per_fu": 122.91
+        },
+        "Ca3N2_hex": {
+          "n_atoms": 10,
+          "n_fu": 2,
+          "E_per_fu": -27.1485,
+          "vol_per_fu": 99.46
+        },
+        "Ca3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -26.5671,
+          "vol_per_fu": 104.77
+        },
+        "Sr3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -24.5389,
+          "vol_per_fu": 124.54
+        },
+        "Ba3N2_bix": {
+          "n_atoms": 40,
+          "n_fu": 8,
+          "E_per_fu": -24.6542,
+          "vol_per_fu": 147.93
+        },
+        "BaNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -15.6968,
+          "vol_per_fu": 52.17
+        },
+        "SrNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -15.8363,
+          "vol_per_fu": 41.7
+        },
+        "CaNH": {
+          "n_atoms": 12,
+          "n_fu": 4,
+          "E_per_fu": -16.4634,
+          "vol_per_fu": 34.58
+        },
+        "Ba3N2": {
+          "best_polymorph": "hex",
+          "E_per_fu": -24.7272,
+          "dE_hex_minus_bix": -0.0731
+        },
+        "Sr3N2": {
+          "best_polymorph": "hex",
+          "E_per_fu": -24.8263,
+          "dE_hex_minus_bix": -0.2874
+        },
+        "Ca3N2": {
+          "best_polymorph": "hex",
+          "E_per_fu": -27.1485,
+          "dE_hex_minus_bix": -0.5814
+        }
+      },
+      "host_LaN_stability": {
+        "250C_10bar": {
+          "dG_LaN_to_LaH2_eV": 0.494,
+          "dG_LaN_to_LaH3_eV": 0.057
+        },
+        "300C_10bar": {
+          "dG_LaN_to_LaH2_eV": 0.543,
+          "dG_LaN_to_LaH3_eV": 0.139
+        }
+      },
+      "dopants": {
+        "Ba": {
+          "ionic_radius_A": 1.35,
+          "E_surface_segregation_eV": -1.36,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 1.137,
+            "to_M3N2": 1.58,
+            "to_MH2_NH3": -0.898,
+            "to_MH2_N2": -0.713,
+            "to_MNH": -0.168,
+            "min_dG_per_complex_eV": -0.898,
+            "min_dG_per_M_eV": -0.449,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 1.137,
+            "to_M3N2": 1.597,
+            "to_MH2_NH3": -0.781,
+            "to_MH2_N2": -0.629,
+            "to_MNH": -0.048,
+            "min_dG_per_complex_eV": -0.781,
+            "min_dG_per_M_eV": -0.391,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": 0.672,
+            "to_M3N2": 1.257,
+            "to_MH2_NH3": 0.229,
+            "to_MH2_N2": -0.33,
+            "to_MNH": 0.434,
+            "min_dG_per_complex_eV": -0.33,
+            "min_dG_per_M_eV": -0.165,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        },
+        "Sr": {
+          "ionic_radius_A": 1.18,
+          "E_surface_segregation_eV": -0.002,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 0.946,
+            "to_M3N2": 1.337,
+            "to_MH2_NH3": -0.947,
+            "to_MH2_N2": -0.762,
+            "to_MNH": -0.623,
+            "min_dG_per_complex_eV": -0.947,
+            "min_dG_per_M_eV": -0.474,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 0.946,
+            "to_M3N2": 1.355,
+            "to_MH2_NH3": -0.83,
+            "to_MH2_N2": -0.678,
+            "to_MNH": -0.503,
+            "min_dG_per_complex_eV": -0.83,
+            "min_dG_per_M_eV": -0.415,
+            "most_competing_phase": "to_MH2_NH3"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": 0.359,
+            "to_M3N2": 0.893,
+            "to_MH2_NH3": 0.059,
+            "to_MH2_N2": -0.5,
+            "to_MNH": -0.142,
+            "min_dG_per_complex_eV": -0.5,
+            "min_dG_per_M_eV": -0.25,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        },
+        "Ca": {
+          "ionic_radius_A": 1.0,
+          "E_surface_segregation_eV": 0.125,
+          "decomp_250C_10bar_with_trimer": {
+            "to_M2N": 0.857,
+            "to_M3N2": 1.034,
+            "to_MH2_NH3": -0.617,
+            "to_MH2_N2": -0.432,
+            "to_MNH": -0.633,
+            "min_dG_per_complex_eV": -0.633,
+            "min_dG_per_M_eV": -0.317,
+            "most_competing_phase": "to_MNH"
+          },
+          "decomp_300C_10bar_with_trimer": {
+            "to_M2N": 0.857,
+            "to_M3N2": 1.051,
+            "to_MH2_NH3": -0.5,
+            "to_MH2_N2": -0.348,
+            "to_MNH": -0.513,
+            "min_dG_per_complex_eV": -0.513,
+            "min_dG_per_M_eV": -0.256,
+            "most_competing_phase": "to_MNH"
+          },
+          "decomp_550C_synthesis_bare": {
+            "to_M2N": -0.113,
+            "to_M3N2": 0.206,
+            "to_MH2_NH3": 0.006,
+            "to_MH2_N2": -0.553,
+            "to_MNH": -0.535,
+            "min_dG_per_complex_eV": -0.553,
+            "min_dG_per_M_eV": -0.277,
+            "most_competing_phase": "to_MH2_N2"
+          }
+        }
+      },
+      "elapsed_s": 123.4
+    }
+  },
+  "catalytic_span_523K": {
+    "Fe2Co1@Sr2La6N-VN": {
+      "N2_mode": "end",
+      "d_NN_A": 1.161,
+      "d_2N_A": 2.887,
+      "G_523K_10bar": {
+        "0_clean": 0.0,
+        "1_N2": -0.139,
+        "2_2N": 0.36,
+        "3_N_NH": 0.081,
+        "4_N_NH2": -0.555,
+        "5_N_NH3": -0.026,
+        "6_N_des1": -0.589,
+        "7_NH": -0.82,
+        "8_NH2": -0.914,
+        "9_NH3": -0.797,
+        "10_2NH3": -0.37
+      },
+      "dG_2H_523K": -1.508,
+      "thermo_span_eV": 0.544,
+      "span_bottleneck": "8_NH2->10_2NH3"
+    },
+    "Fe2Co1@Ca2La6N-VN": {
+      "N2_mode": "side",
+      "d_NN_A": 1.238,
+      "d_2N_A": 1.24,
+      "G_523K_10bar": {
+        "0_clean": 0.0,
+        "1_N2": -0.177,
+        "2_2N": -0.145,
+        "3_N_NH": 0.173,
+        "4_N_NH2": 0.218,
+        "5_N_NH3": 0.756,
+        "6_N_des1": -1.245,
+        "7_NH": -1.125,
+        "8_NH2": -1.251,
+        "9_NH3": -0.834,
+        "10_2NH3": -0.37
+      },
+      "dG_2H_523K": -1.342,
+      "thermo_span_eV": 0.934,
+      "span_bottleneck": "1_N2->5_N_NH3"
+    }
+  },
+  "BaH2_extraction_neb": {
+    "Ea_OMAT0_FP64_eV": 0.0047,
+    "dE_OMAT0_FP64_eV": -0.0143,
+    "Ea_MPA0_FP64_SP_eV": 0.029,
+    "dE_MPA0_FP64_SP_eV": 0.019,
+    "z_Ba_IS_TS_FS_A": [
+      10.754,
+      10.758,
+      10.763
+    ],
+    "d_Ba_displacement_A": 0.04,
+    "profile_OMAT0_eV": [
+      0.0,
+      -0.0007,
+      0.0002,
+      0.0018,
+      0.0047,
+      -0.0147,
+      -0.0143
+    ]
+  },
+  "catalytic_span_523K_MPA0": {
+    "Fe2Co1@Sr2La6N-VN": {
+      "G_523K_10bar": {
+        "0_clean": 0.0,
+        "1_N2": -0.017,
+        "2_2N": 0.316,
+        "3_N_NH": -1.604,
+        "4_N_NH2": -1.849,
+        "5_N_NH3": -1.129,
+        "6_N_des1": -0.764,
+        "7_NH": -1.074,
+        "8_NH2": -1.014,
+        "9_NH3": -1.641,
+        "10_2NH3": -0.37
+      },
+      "thermo_span_eV": 1.479,
+      "span_bottleneck": "4_N_NH2->10_2NH3"
+    },
+    "Fe2Co1@Ca2La6N-VN": {
+      "G_523K_10bar": {
+        "0_clean": 0.0,
+        "1_N2": -0.361,
+        "2_2N": -1.901,
+        "3_N_NH": -2.618,
+        "4_N_NH2": -2.751,
+        "5_N_NH3": -2.063,
+        "6_N_des1": -1.256,
+        "7_NH": -1.703,
+        "8_NH2": -1.567,
+        "9_NH3": -0.423,
+        "10_2NH3": -0.37
+      },
+      "thermo_span_eV": 2.381,
+      "span_bottleneck": "4_N_NH2->10_2NH3"
+    }
+  },
+  "BaH2_kinetic_extraction_scan": {
+    "dz_A": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5
+    ],
+    "z0_Ba_A": 10.754,
+    "dE_OMAT0_FP64_eV": [
+      0.0,
+      0.143,
+      0.541,
+      0.992,
+      1.296,
+      1.608,
+      1.868,
+      1.906
+    ],
+    "dE_MPA0_FP64_SP_eV": [
+      0.0,
+      0.21,
+      0.634,
+      1.041,
+      1.422,
+      1.831,
+      2.088,
+      2.008
+    ],
+    "extraction_barrier_OMAT0_eV": 1.906,
+    "extraction_barrier_MPA0_eV": 2.088
+  }
+}

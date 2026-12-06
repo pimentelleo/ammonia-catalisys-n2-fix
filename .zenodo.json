@@ -1,0 +1,34 @@
+{
+  "title": "Aliovalent Kröger-Vink Ba2+ Modulation De-Poisons Sub-Nanometer Fe2Co1/LaN Catalysts for Mild-Condition Ammonia Synthesis (v3.0 Spin-DFT Validated Dataset & Preprint)",
+  "upload_type": "dataset",
+  "description": "Open FAIR computational catalysis dataset, ChemRxiv preprint (PDF/DOCX/LaTeX), 12-slide presentation deck, relaxed FP64 structures (XYZ/POSCAR), 6 elementary CI-NEB barriers, 523 K NVT MLMD trajectories, 22-phase Ba/Sr/Ca solid-state stability & kinetic locking data, coupled steady-state microkinetics, direct spin-polarized plane-wave DFT validation outputs & orbital-resolved PDOS/Lowdin spin logs (Quantum ESPRESSO 7.5, PBE-D3(BJ), GBRV USPP, nspin=2), and ready-to-run HPC VASP/QE suites.",
+  "creators": [
+    {
+      "name": "Pimentel, Leonardo",
+      "affiliation": "Independent Computational Catalysis Research (@pimentelleo)"
+    }
+  ],
+  "keywords": [
+    "ammonia synthesis",
+    "nitrogen fixation",
+    "heterogeneous catalysis",
+    "Kroger-Vink doping",
+    "lanthanum nitride",
+    "sub-nanometer clusters",
+    "machine learning interatomic potentials",
+    "MACE",
+    "spin-polarized DFT",
+    "Quantum ESPRESSO",
+    "microkinetic modeling"
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "version": "3.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pimentelleo/ammonia-catalisys-n2-fix",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

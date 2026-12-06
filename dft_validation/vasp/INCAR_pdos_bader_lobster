@@ -1,0 +1,22 @@
+# Static electronic structure: PDOS, Bader (AECCAR0/2), Charge Diff (CHGCAR), LOBSTER ICOHP
+SYSTEM   = Fe2Co1_LaN_VN_Electronic
+ENCUT    = 500
+PREC     = Accurate
+ALGO     = Normal
+EDIFF    = 1E-6
+NSW      = 0
+ISMEAR   = 0
+SIGMA    = 0.05
+ISPIN    = 2
+MAGMOM   = 1*2.5 2*3.5 32*0.6 33*0.6
+IVDW     = 12
+IDIPOL   = 3
+LDIPOL   = .TRUE.
+LASPH    = .TRUE.
+LORBIT   = 11          # Site- and l,m-projected DOS
+NEDOS    = 3001
+ISYM     = -1          # Required for LOBSTER COHP
+NBANDS   = 560         # >= total basis functions for LOBSTER projection
+LAECHG   = .TRUE.      # Outputs AECCAR0 & AECCAR2 for Bader charge analysis
+LCHARG   = .TRUE.      # Outputs CHGCAR for Delta_rho visualization
+LWAVE    = .TRUE.      # Outputs WAVECAR for LOBSTER COHP

@@ -1,0 +1,27 @@
+# VTST Climbing-Image NEB (5 intermediate images) for N2 cleavage & *NH2 site-hopping
+SYSTEM   = Fe2Co1_LaN_VN_CINEB
+ENCUT    = 500
+PREC     = Accurate
+ALGO     = Fast
+EDIFF    = 1E-5
+EDIFFG   = -0.04
+ISMEAR   = 0
+SIGMA    = 0.05
+ISPIN    = 2
+MAGMOM   = 1*2.5 2*3.5 32*0.6 33*0.6
+IVDW     = 12
+IDIPOL   = 3
+LDIPOL   = .TRUE.
+LASPH    = .TRUE.
+LREAL    = Auto
+# VTST CI-NEB parameters
+IMAGES   = 5
+SPRING   = -5.0
+LCLIMB   = .TRUE.
+ICHAIN   = 0
+IOPT     = 7           # FIRE optimizer (or 1 = LBFGS)
+IBRION   = 3
+POTIM    = 0.0
+NSW      = 250
+LWAVE    = .FALSE.
+LCHARG   = .FALSE.

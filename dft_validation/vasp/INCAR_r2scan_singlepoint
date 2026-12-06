@@ -1,0 +1,21 @@
+# Meta-GGA r2SCAN + rVV10 single-point validation on PBE-D3(BJ) geometries
+SYSTEM   = Fe2Co1_LaN_VN_r2SCAN_rVV10
+METAGGA  = R2SCAN
+LUSE_VDW = .TRUE.
+BPARAM   = 11.95       # r2SCAN+rVV10 dispersion parameter
+ENCUT    = 550
+PREC     = Accurate
+ALGO     = All
+EDIFF    = 1E-6
+NELM     = 200
+NSW      = 0
+ISMEAR   = 0
+SIGMA    = 0.05
+ISPIN    = 2
+MAGMOM   = 1*2.5 2*3.5 32*0.6 33*0.6
+IDIPOL   = 3
+LDIPOL   = .TRUE.
+LASPH    = .TRUE.
+LREAL    = .FALSE.
+LWAVE    = .FALSE.
+LCHARG   = .FALSE.

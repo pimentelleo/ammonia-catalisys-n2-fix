@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these structures, spin-DFT outputs, scripts, or datasets in your research, please cite this work."
+title: "Aliovalent Kröger-Vink Ba2+ Modulation De-Poisons Sub-Nanometer Fe2Co1/LaN Catalysts for Mild-Condition Ammonia Synthesis"
+type: dataset
+date-released: 2026-12-06
+version: 3.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/pimentelleo/ammonia-catalisys-n2-fix"
+url: "https://github.com/pimentelleo/ammonia-catalisys-n2-fix"
+keywords:
+  - ammonia synthesis
+  - nitrogen fixation
+  - heterogeneous catalysis
+  - Kroger-Vink doping
+  - lanthanum nitride
+  - sub-nanometer clusters
+  - machine learning interatomic potentials
+  - MACE
+  - spin-polarized DFT
+  - Quantum ESPRESSO
+  - microkinetic modeling
+authors:
+  - family-names: "Pimentel"
+    given-names: "Leonardo"
+    alias: "@pimentelleo"
+    email: "leonardociberxon@gmail.com"
+abstract: >-
+  Open FAIR computational dataset (v3.0, Spin-DFT Validated), relaxed FP64 atomic structures
+  (XYZ and VASP POSCAR), six elementary climbing-image NEB transition states, 523 K NVT
+  molecular dynamics trajectories, 22-phase alkaline-earth (Ca/Sr/Ba) solid-state stability
+  and BaH2 kinetic locking scans, dual-MLIP epistemic cross-validation (MACE-OMAT-0+D3 and
+  MACE-MPA-0+D3), direct spin-polarized plane-wave DFT validation outputs and orbital-resolved
+  PDOS/Lowdin spin logs (Quantum ESPRESSO 7.5, PBE-D3(BJ), GBRV USPP, nspin=2), exact coupled
+  10-state steady-state microkinetic code, and ready-to-run HPC VASP/QE verification suites.
