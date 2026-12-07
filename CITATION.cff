@@ -2,8 +2,16 @@ cff-version: 1.2.0
 message: "If you use these structures, spin-DFT outputs, scripts, or datasets in your research, please cite this work."
 title: "Aliovalent Kröger-Vink Ba2+ Modulation De-Poisons Sub-Nanometer Fe2Co1/LaN Catalysts for Mild-Condition Ammonia Synthesis"
 type: dataset
-date-released: 2026-12-06
-version: 3.0.0
+date-released: 2026-12-07
+version: 3.0.1
+doi: "10.5281/zenodo.24945197"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24945197"
+    description: "Zenodo Concept DOI (always resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24945198"
+    description: "Zenodo Archival DOI for release v3.0.1-zenodo"
 license: CC-BY-4.0
 repository-code: "https://github.com/pimentelleo/ammonia-catalisys-n2-fix"
 url: "https://github.com/pimentelleo/ammonia-catalisys-n2-fix"

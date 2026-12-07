@@ -1,5 +1,6 @@
 # Aliovalent Kröger–Vink Ba²⁺ Modulation De-Poisons Sub-Nanometer Fe₂Co₁/LaN Catalysts for Mild-Condition Ammonia Synthesis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945197.svg)](https://doi.org/10.5281/zenodo.24945197)
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Release-v3.0%20Spin--DFT%20Validated-007A78.svg)](https://github.com/pimentelleo/ammonia-catalisys-n2-fix/releases)
@@ -7,6 +8,7 @@
 > **v3.0 (Spin-Polarized Plane-Wave DFT Validated)** — Open FAIR Computational Dataset, ChemRxiv Preprint (`PDF`/`DOCX`/`LaTeX`), 12-Slide Collaboration Deck (`PPTX`), Quantum ESPRESSO 7.5 Spin-DFT & PDOS Logs, Coupled Microkinetics, and Ready-to-Run HPC VASP/QE Suites.
 
 **Author & Correspondence:** Leonardo Pimentel ([@pimentelleo](https://github.com/pimentelleo), `leonardociberxon@gmail.com`)  
+**Zenodo Permanent DOI:** [10.5281/zenodo.24945197](https://doi.org/10.5281/zenodo.24945197) (latest version) · [10.5281/zenodo.24945198](https://doi.org/10.5281/zenodo.24945198) (`v3.0.1-zenodo`)  
 **Quick Downloads:** [Preprint PDF](manuscript/manuscript_chemrxiv.pdf) · [Preprint Word (.docx)](manuscript/manuscript_chemrxiv.docx) · [Preprint LaTeX (.tex)](manuscript/manuscript_chemrxiv.tex) · [12-Slide Scientific Deck (.pptx)](presentation/Fe2Co1_Ba2La6N_Ammonia_Catalysis_Deck_v3.pptx) · [Master Spin-DFT JSON](data/gbrv_full_dft_results.json)
 
 ---
