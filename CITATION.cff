@@ -3,7 +3,7 @@ message: "If you use these structures, spin-DFT outputs, scripts, or datasets in
 title: "Aliovalent Kröger-Vink Ba2+ Modulation De-Poisons Sub-Nanometer Fe2Co1/LaN Catalysts for Mild-Condition Ammonia Synthesis"
 type: dataset
 date-released: 2026-12-07
-version: 3.0.1
+version: 3.0.2
 doi: "10.5281/zenodo.24945197"
 identifiers:
   - type: doi
